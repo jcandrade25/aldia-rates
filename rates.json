@@ -2,7 +2,7 @@
   "updated": "2026-12-24",
   "note": "Tasas E.A. publicadas por cada entidad, verificadas en sus sitios oficiales y en prensa; cada ítem trae su fecha de verificación. Cada entidad puede cambiarlas sin aviso; son referenciales.",
   "rates": [
-    {"entidad":"AV Villas","producto":"Bolsillos con rentabilidad","tipo":"cuenta","tasa_ea":12.0,"bajo_monto":false,"color":"#ED1C24","condiciones":"Desde $500.000, plazo mín. 31 días; hasta 12% E.A. según monto y plazo","verificado":"2026-06-13","fuente":"AV Villas"},
+    {"entidad":"AV Villas","producto":"Bolsillos con rentabilidad","tipo":"cuenta","tasa_ea":13.0,"bajo_monto":false,"color":"#ED1C24","condiciones":"Desde $500.000, plazo mín. 31 días; tasa máxima, según monto y plazo","verificado":"2026-12-24","fuente":"La República"},
     {"entidad":"Dale!","producto":"Cuenta remunerada","tipo":"cuenta","tasa_ea":10.5,"bajo_monto":true,"color":"#00C2A8","condiciones":"Depósito de bajo monto; 100% digital","verificado":"2026-12-24","fuente":"La República"},
     {"entidad":"Banco Finandina","producto":"Cuenta de ahorro digital","tipo":"cuenta","tasa_ea":10.5,"bajo_monto":false,"color":"#1B2A66","condiciones":"Cuenta de ahorro remunerada","verificado":"2026-12-24","fuente":"Banco Finandina"},
     {"entidad":"BBVA","producto":"Cuenta remunerada","tipo":"cuenta","tasa_ea":8.5,"bajo_monto":false,"color":"#004481","condiciones":"Cuenta remunerada BBVA","verificado":"2026-12-24","fuente":"La República"},
@@ -14,24 +14,24 @@
     {"entidad":"Nu","producto":"Cajitas de ahorro","tipo":"cuenta","tasa_ea":9.35,"bajo_monto":false,"color":"#820AD1","condiciones":"Rendimiento diario, sin monto mínimo","verificado":"2026-12-24","fuente":"La República"},
     {"entidad":"RappiPay","producto":"RappiCuenta (en Bolsillos)","tipo":"cuenta","tasa_ea":9.0,"bajo_monto":true,"color":"#FF441F","condiciones":"9% E.A. en Bolsillos; fuera 0,1%","verificado":"2026-12-24","fuente":"La República"},
     {"entidad":"Nequi","producto":"Bolsillos / Metas","tipo":"cuenta","tasa_ea":0.1,"bajo_monto":true,"color":"#4A00E0","condiciones":"Depósito de bajo monto","verificado":"2026-06-12","fuente":"Nequi"},
-    {"entidad":"Daviplata","producto":"Bolsillos","tipo":"cuenta","tasa_ea":8.0,"bajo_monto":true,"color":"#ED1C27","condiciones":"Saldo prom. ≥ $5M: 8% E.A. (8,5% con nómina); saldos menores 0,10%. Misiones de Ahorro hasta 9%","verificado":"2026-06-13","fuente":"Davivienda"},
+    {"entidad":"Daviplata","producto":"Bolsillos","tipo":"cuenta","tasa_ea":11.0,"bajo_monto":true,"color":"#ED1C27","condiciones":"Desde $1, sin permanencia mínima; se abona como premio mensual, campaña hasta el 31-mar-2027","verificado":"2026-12-24","fuente":"DaviPlata"},
 
-    {"entidad":"Banco de Occidente","producto":"CDT","tipo":"cdt","plazo":"360 días","tasa_ea":13.45,"bajo_monto":false,"color":"#E4002B","condiciones":"Varía por monto/canal","verificado":"2026-04-02","fuente":"Rankia"},
-    {"entidad":"BBVA","producto":"CDT digital","tipo":"cdt","plazo":"360 días","tasa_ea":13.31,"bajo_monto":false,"color":"#004481","condiciones":"Canal digital","verificado":"2026-04-02","fuente":"Rankia"},
+    {"entidad":"Banco de Occidente","producto":"CDT","tipo":"cdt","plazo":"360 días","tasa_ea":12.15,"bajo_monto":false,"color":"#E4002B","condiciones":"Varía por monto/canal","verificado":"2026-12-24","fuente":"Banco de Occidente"},
+    {"entidad":"BBVA","producto":"CDT digital","tipo":"cdt","plazo":"360 días","tasa_ea":10.75,"bajo_monto":false,"color":"#004481","condiciones":"Canal digital","verificado":"2026-12-24","fuente":"BBVA"},
     {"entidad":"Koa","producto":"CDT","tipo":"cdt","plazo":"360 días","tasa_ea":13.1,"bajo_monto":false,"color":"#00B86B","condiciones":"Desde $250.000; calificación AA","verificado":"2026-12-24","fuente":"KOA"},
     {"entidad":"Pibank","producto":"CDT","tipo":"cdt","plazo":"360 días","tasa_ea":13.5,"bajo_monto":false,"color":"#00A0DF","condiciones":"Desde $100.000; requiere Cuenta Pibank","verificado":"2026-12-24","fuente":"La República"},
     {"entidad":"Mibanco","producto":"CDT","tipo":"cdt","plazo":"360 días","tasa_ea":12.65,"bajo_monto":false,"color":"#E2001A","condiciones":"Microfinanciera","verificado":"2026-12-24","fuente":"Portafolio"},
     {"entidad":"Bancamía","producto":"CDT","tipo":"cdt","plazo":"360 días","tasa_ea":12.5,"bajo_monto":false,"color":"#F47920","condiciones":"Microfinanciera","verificado":"2026-12-24","fuente":"Portafolio"},
-    {"entidad":"Banco de Bogotá","producto":"CDT","tipo":"cdt","plazo":"360 días","tasa_ea":10.3,"bajo_monto":false,"color":"#002F87","condiciones":"Desde $100.000","verificado":"2026-09-21","fuente":"LaFM"},
+    {"entidad":"Banco de Bogotá","producto":"CDT","tipo":"cdt","plazo":"360 días","tasa_ea":11.5,"bajo_monto":false,"color":"#002F87","condiciones":"Desde $100.000","verificado":"2026-12-24","fuente":"Banco de Bogotá"},
     {"entidad":"Banco W","producto":"CDT digital","tipo":"cdt","plazo":"360 días","tasa_ea":13.2,"bajo_monto":false,"color":"#00843D","condiciones":"Desde $200.000; Fogafín AAA","verificado":"2026-12-24","fuente":"Portafolio"},
-    {"entidad":"AV Villas","producto":"CDT digital","tipo":"cdt","plazo":"360 días","tasa_ea":12.0,"bajo_monto":false,"color":"#ED1C24","condiciones":"Desde $500.000; apertura por PSE","verificado":"2026-06-09","fuente":"El Colombiano"},
-    {"entidad":"Bancolombia","producto":"CDT virtual","tipo":"cdt","plazo":"360 días","tasa_ea":11.51,"bajo_monto":false,"color":"#FDDA24","condiciones":"Desde $500.000","verificado":"2026-04-02","fuente":"Rankia"},
-    {"entidad":"Nu","producto":"CDT","tipo":"cdt","plazo":"360 días","tasa_ea":11.0,"bajo_monto":false,"color":"#820AD1","condiciones":"Desde $50.000; 100% app","verificado":"2026-09-21","fuente":"LaFM"},
+    {"entidad":"AV Villas","producto":"CDT digital","tipo":"cdt","plazo":"360 días","tasa_ea":11.4,"bajo_monto":false,"color":"#ED1C24","condiciones":"Desde $500.000; apertura por PSE","verificado":"2026-12-24","fuente":"AV Villas"},
+    {"entidad":"Bancolombia","producto":"CDT virtual","tipo":"cdt","plazo":"360 días","tasa_ea":11.8,"bajo_monto":false,"color":"#FDDA24","condiciones":"Desde $500.000","verificado":"2026-12-24","fuente":"Bancolombia"},
+    {"entidad":"Nu","producto":"CDT","tipo":"cdt","plazo":"360 días","tasa_ea":11.1,"bajo_monto":false,"color":"#820AD1","condiciones":"Desde $50.000; 100% app","verificado":"2026-12-24","fuente":"Nu"},
     {"entidad":"Lulo Bank","producto":"CDT","tipo":"cdt","plazo":"360 días","tasa_ea":13.0,"bajo_monto":false,"color":"#EC1C7D","condiciones":"Desde $100.000","verificado":"2026-12-24","fuente":"Infobae"},
     {"entidad":"Bancoomeva","producto":"CDT","tipo":"cdt","plazo":"360 días","tasa_ea":11.5,"bajo_monto":false,"color":"#00803F","condiciones":"Desde $300.000","verificado":"2026-06-12","fuente":"Bancoomeva"},
-    {"entidad":"Scotiabank Colpatria","producto":"CDT digital","tipo":"cdt","plazo":"360 días","tasa_ea":11.0,"bajo_monto":false,"color":"#EC111A","condiciones":"Mejora con cuenta nómina","verificado":"2026-06-12","fuente":"Scotiabank"},
+    {"entidad":"Scotiabank Colpatria","producto":"CDT digital","tipo":"cdt","plazo":"360 días","tasa_ea":11.3,"bajo_monto":false,"color":"#EC111A","condiciones":"Mejora con cuenta nómina","verificado":"2026-12-24","fuente":"DAVIbank"},
     {"entidad":"RappiPay","producto":"Bóveda","tipo":"cdt","plazo":"180 días","tasa_ea":11.5,"bajo_monto":false,"color":"#FF441F","condiciones":"Retiro anticipado 0,1%","verificado":"2026-11-09","fuente":"Forbes Colombia"},
-    {"entidad":"Nu","producto":"CDT","tipo":"cdt","plazo":"180 días","tasa_ea":10.5,"bajo_monto":false,"color":"#820AD1","condiciones":"Desde $50.000","verificado":"2026-09-21","fuente":"LaFM"},
-    {"entidad":"Davivienda","producto":"CDT digital","tipo":"cdt","plazo":"180 días","tasa_ea":9.3,"bajo_monto":false,"color":"#ED1C27","condiciones":"Desde $500.000","verificado":"2026-09-21","fuente":"LaFM"}
+    {"entidad":"Nu","producto":"CDT","tipo":"cdt","plazo":"180 días","tasa_ea":10.6,"bajo_monto":false,"color":"#820AD1","condiciones":"Desde $50.000","verificado":"2026-12-24","fuente":"Nu"},
+    {"entidad":"Davivienda","producto":"CDT digital","tipo":"cdt","plazo":"180 días","tasa_ea":11.1,"bajo_monto":false,"color":"#ED1C27","condiciones":"Desde $500.000","verificado":"2026-12-24","fuente":"Davivienda"}
   ]
 }
